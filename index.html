@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0e1f" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Notas" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <title>Notas Musicales</title>
+    <style>
+      html, body {
+        margin: 0; padding: 0;
+        background: #0a0e1f;
+        color: #f4ead5;
+        font-family: Georgia, serif;
+        -webkit-tap-highlight-color: transparent;
+        overscroll-behavior: none;
+      }
+      #root { min-height: 100vh; }
+      .splash {
+        position: fixed; inset: 0;
+        display: flex; flex-direction: column;
+        align-items: center; justify-content: center;
+        background: linear-gradient(160deg, #0a0e1f 0%, #14102a 60%, #1a0e1c 100%);
+        font-family: Georgia, serif;
+      }
+      .splash-clef {
+        font-size: 96px;
+        background: linear-gradient(180deg, #f3d99a 0%, #c9a961 50%, #8b6f3a 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: pulse 1.6s ease-in-out infinite;
+      }
+      .splash-text {
+        margin-top: 8px;
+        font-style: italic;
+        letter-spacing: 0.2em;
+        color: #c9a961;
+        font-size: 14px;
+        text-transform: uppercase;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.6; transform: scale(0.95); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="splash">
+        <div class="splash-clef">𝄞</div>
+        <div class="splash-text">Cargando…</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
